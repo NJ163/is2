@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IS²（アイシス）</title>
+<style>
+  body { margin: 0; background: #f4f5f7; color: #26272b; font-family: "Yu Gothic UI", "Meiryo", sans-serif; line-height: 1.8; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  .sub { color: #6b6f78; margin: 0 0 24px; }
+  h2 { font-size: 17px; margin: 28px 0 8px; }
+  p, li { font-size: 15px; }
+  a { color: #1a5fb4; }
+  h3 { font-size: 16px; margin: 28px 0 4px; }
+  h4 { font-size: 15px; margin: 20px 0 4px; }
+  .guide { background: #fff; border: 1px solid #dcdfe5; border-radius: 10px; padding: 4px 22px 20px; margin: 28px 0; }
+  .guide h2 { font-size: 20px; margin-top: 16px; }
+  .dl { display: inline-block; background: #1a5fb4; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 8px; font-weight: bold; }
+  figure { margin: 10px 0 18px; }
+  figure img { display: block; max-width: 100%; height: auto; }
+  figcaption { color: #6b6f78; font-size: 13px; }
+  .why { background: #eef4fb; border-left: 4px solid #1a5fb4; padding: 8px 14px; margin: 14px 0; }
+  .stop { background: #fdf1ee; border-left: 4px solid #c0392b; padding: 8px 14px; margin: 14px 0; }
+  .why p, .stop p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>IS²</h1>
+<p class="sub">アイシス — 軽快な PDF ビューア＋軽量エディタ（Windows）</p>
+
+<p>IS² は、PDF の閲覧・検索・コピー・印刷を軽快に行い、文字や図形の追加、ページの整理、電子署名などの編集もできる Windows 用のアプリです。</p>
+
+<h2>ログインと料金</h2>
+<ul>
+  <li><b>PDF を見るだけなら、ログインは要りません。</b>検索、コピー、印刷も、そのまま使えます。</li>
+  <li><b>文字を書き込む、PDF を保存するなどの編集機能は、Google アカウントでログインして使います。</b></li>
+  <li><b>ログインしても、料金はかかりません。</b>試用版は無料で、クレジットカードなどの登録もありません。</li>
+</ul>
+<p>書類の読み取りに外部の AI を使うよう自分で設定したときだけ、その AI の会社の利用料がかかることがあります（はじめは「使わない」になっています）。ログインで受け取る情報とその扱いは、<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>試用版の配布</h2>
+<p>IS² は休日に個人で作っているアプリです。いまは試用版を無料で配っています。</p>
+<ul>
+  <li><a href="#hajimete">はじめての方へ（ダウンロードからログインまでの手順）</a></li>
+  <li><a href="https://github.com/NJ163/is2/releases/tag/v0.13.3">バージョン 0.13.3 のダウンロードページ</a></li>
+  <li><a href="https://github.com/NJ163/is2#readme">できることと動作環境の説明</a></li>
+  <li><a href="https://github.com/NJ163/is2/blob/main/TERMS.md">利用条件</a>（使う前にお読みください）</li>
+</ul>
+<p>無保証の試用版です。大事なファイルは控えを取ってから使ってください。</p>
+
+<section class="guide" id="hajimete">
+<h2>はじめての方へ</h2>
+<p>ダウンロードからログインまでの手順です。途中で注意の画面が出ますが、下のとおりに進めれば大丈夫です。</p>
+
+<h3>1. ダウンロードする</h3>
+<p><a class="dl" href="https://github.com/NJ163/is2/releases/download/v0.13.3/IS2_0.13.3_x64-setup.exe">IS² をダウンロードする（約39MB）</a></p>
+<p>終わると、「ダウンロード」フォルダーに「IS2_0.13.3_x64-setup.exe」というファイルができます。</p>
+<p>ブラウザ（ホームページを見るソフト）が、途中で注意を出すことがあります。そのときは次のように進めます。</p>
+<ul>
+  <li><b>Microsoft Edge で「一般的にダウンロードされていません」と出たとき</b>：その表示にマウスを合わせ、「…」→「保存」を押します。次に「削除」の右にある「∨」→「保持する」を押します。</li>
+  <li><b>Google Chrome で「不審なダウンロードをブロックしました」「未確認のダウンロードをブロックしました」と出たとき</b>：そのファイル名を押し、「不審なファイルをダウンロード」または「未確認のファイルをダウンロード」を押します。</li>
+</ul>
+
+<h3>2. ファイルを開く</h3>
+<p>ダウンロードした「IS2_0.13.3_x64-setup.exe」をダブルクリックします。青い画面で「Windows によって PC が保護されました」と出たら、次の2つを順に押します。</p>
+<p><b>(1)「詳細情報」を押します。</b></p>
+<figure><a href="images/01-windows-warning.png"><img src="images/01-windows-warning.png" width="532" height="498" alt="「Windows によって PC が保護されました」の画面。「詳細情報」に赤い枠"></a><figcaption>最初の画面。赤い枠の「詳細情報」を押します。</figcaption></figure>
+<p><b>(2)「アプリ」が「IS2_0.13.3_x64-setup.exe」になっていることを見て、「実行」を押します。</b></p>
+<figure><a href="images/02-windows-run.png"><img src="images/02-windows-run.png" width="532" height="498" alt="「詳細情報」を押した後の画面。「実行」に赤い枠"></a><figcaption>「詳細情報」を押した後の画面。赤い枠の「実行」を押します。</figcaption></figure>
+<div class="why">
+<p><b>なぜこの画面が出るのですか？</b></p>
+<p>ウイルスが見つかったという意味ではありません。作った人を証明する有料の「署名」を IS² に付けていないため、Windows が「まだよく知らないアプリ」として、念のため止めています。「不明な発行元」と出るのも同じ理由です。</p>
+<p>配っているファイルは、Windows に付いているウイルス対策（Microsoft Defender）で調べ、問題が見つからないことを確かめています（2026年12月20日）。</p>
+</div>
+<div class="stop">
+<p><b>こんなときは進めないでください</b></p>
+<p>「ウイルス」「マルウェア」と出たとき、またはファイルの名前が上と違うときは、開かずに<a href="#toiawase">お問い合わせ</a>ください。IS² は、必ずこのページからダウンロードしてください。</p>
+<p>「スマート アプリ コントロール」という名前の画面で止められ、「実行」が出ないパソコンでは、いまの試用版は使えません。Windows の設定は変えずに、そのまま閉じてください。</p>
+</div>
+
+<h3>3. インストールする</h3>
+<p>画面の案内のとおりに、右下のボタンを押していきます。</p>
+<ol>
+  <li>「IS² セットアップへようこそ」と出たら、「次へ」を押します。</li>
+  <li>「インストール先の選択」と出たら、何も変えずに「次へ」を押します。インストールが始まります。</li>
+  <li>終わったら「次へ」を押し、最後に「完了」を押します。</li>
+</ol>
+<figure><a href="images/03-install.png"><img src="images/03-install.png" width="581" height="357" alt="「IS² セットアップへようこそ」の画面。「次へ」に赤い枠"></a><figcaption>インストールの最初の画面。赤い枠の「次へ」を押します。</figcaption></figure>
+<p>次からは、スタートメニューの「IS²」から開けます。見るだけ・印刷するだけなら、ここまでで使えます。</p>
+
+<h3>4. Google アカウントでログインする</h3>
+<p>PDF を見るだけなら、ログインは要りません。文字を書き込む、PDF を保存するなどの編集機能を使うときに、ログインします。<b>ログインしても料金はかかりません。</b></p>
+<p><b>(1) IS² の画面の右上の「ログイン」を押し、開いた画面で「Google でログイン」を押します。</b></p>
+<figure><a href="images/04-login-button.png"><img src="images/04-login-button.png" width="1280" height="250" alt="IS² の画面の上の帯。右端の「ログイン」に赤い枠"></a><figcaption>IS² の画面。押すと大きく表示します。</figcaption></figure>
+<p><b>(2) ブラウザに「アカウントを選択してください」と出たら、使うアカウントを押します。</b></p>
+<figure><a href="images/05-google-account.png"><img src="images/05-google-account.png" width="1062" height="407" alt="「アカウントを選択してください」の画面"></a><figcaption>アカウントを選ぶ画面（名前とメールアドレスは見本です）。</figcaption></figure>
+<p>アカウントが出ないときは、Google のメールアドレスとパスワードを入れます。パスワードを入れる相手は Google です。IS² には伝わりません。</p>
+<p><b>(3)「IS² にログイン」と出たら、「次へ」を押します。</b>（2回目からは「IS² に再ログインしようとしています」と出ます。同じく「次へ」を押します。）</p>
+<figure><a href="images/06-google-consent.png"><img src="images/06-google-consent.png" width="1062" height="465" alt="「IS² にログイン」の画面。「次へ」に赤い枠"></a><figcaption>許可を求める画面（メールアドレスは見本です）。</figcaption></figure>
+<p><b>(4)「ログインしました」と出たら、IS² の画面に戻ります。</b>「ログイン中」と出ていれば終わりです。</p>
+<figure><a href="images/07-logged-in.png"><img src="images/07-logged-in.png" width="543" height="102" alt="IS² の設定の画面に「ログイン中」と出ている"></a><figcaption>ログインできたときの IS² の画面（メールアドレスは見本です）。</figcaption></figure>
+<p>ログインは5分以内に済ませてください。過ぎたときは、もう一度 (1) から始めます。</p>
+
+<div class="why">
+<p><b>何の情報を渡すのですか？</b></p>
+<p>IS² が Google から受け取るのは、<b>メールアドレス</b>と、<b>本人かどうかを確かめるための番号</b>だけです（事務所や会社の Google アカウントでは、所属先を表す「@」の後ろの部分も受け取ります）。</p>
+<p>パスワード、メールの中身、連絡先、Google ドライブのファイルは見ません。試用版では、受け取った情報はお使いのパソコンの中だけで使い、作った人にも届きません。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+</div>
+<div class="stop">
+<p><b>「このアプリは Google で確認されていません」と出たとき</b></p>
+<p>IS² では、ふつうこの注意は出ません。出たときは先へ進めずに画面を閉じ、<a href="#toiawase">お問い合わせ</a>ください。</p>
+<p>事務所や会社の Google アカウントで「管理者」に関する案内が出て進めないときは、そのアカウントの管理をしている方にご相談いただくか、個人の Google アカウントをお使いください。</p>
+</div>
+</section>
+
+<h2 id="toiawase">お問い合わせ</h2>
+<p>X の <a href="https://x.com/holiday_josys">@holiday_josys</a> へ DM でお寄せください。</p>
+
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+<p class="sub">提供者：休日情ｼｽ</p>
+</main>
+</body>
+</html>

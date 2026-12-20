@@ -1,0 +1,11 @@
+{
+  "version": "0.13.3",
+  "notes": "最初の試用版です。",
+  "pub_date": "2026-12-20T11:11:30Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkpJcnQ3MW9GUXNiQTkxMTJ2ZXh0NTlPU0cwTWV2ZEZQSGNZVElRNUJSUTZpZVdPU01hU2hSQXRndURsSzNZTGYwVmtJY3craUdZSzVVeUJESUFNTXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU1Nzc4CWZpbGU6SVPCsl8wLjEzLjNfeDY0LXNldHVwLmV4ZQpqNWZVeW9hemU5bzF1aVh1MTR5anJvc1FWVWY2TWFxUm9oaTd6dkI0MHY4S08rRW1KVWxLK3p5WWc1ak5RYkhnNUJ4a2d4MGRRazdvemxCeXNmM0JEQT09Cg==",
+      "url": "https://github.com/NJ163/is2/releases/download/v0.13.3/IS2_0.13.3_x64-setup.exe"
+    }
+  }
+}
