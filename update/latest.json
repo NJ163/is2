@@ -1,11 +1,11 @@
 {
-  "version": "0.13.3",
-  "notes": "最初の試用版です。",
-  "pub_date": "2026-12-20T11:11:30Z",
+  "version": "0.13.7",
+  "notes": "線なぞりの「使い方」の説明を、今の操作（線に沿ってクリックで点を置き、Enter かダブルクリックで引く）に合わせました。使い方ガイドの線なぞり・塗りつぶし・セット差込の説明を直し、「公図で調査素図を作る」の節を足しました。",
+  "pub_date": "2026-12-21T05:09:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkpJcnQ3MW9GUXNiQTkxMTJ2ZXh0NTlPU0cwTWV2ZEZQSGNZVElRNUJSUTZpZVdPU01hU2hSQXRndURsSzNZTGYwVmtJY3craUdZSzVVeUJESUFNTXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU1Nzc4CWZpbGU6SVPCsl8wLjEzLjNfeDY0LXNldHVwLmV4ZQpqNWZVeW9hemU5bzF1aVh1MTR5anJvc1FWVWY2TWFxUm9oaTd6dkI0MHY4S08rRW1KVWxLK3p5WWc1ak5RYkhnNUJ4a2d4MGRRazdvemxCeXNmM0JEQT09Cg==",
-      "url": "https://github.com/NJ163/is2/releases/download/v0.13.3/IS2_0.13.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkVSK0pKYzZsWmZUMlpyMW44KzZaTmFicVAzajhsQTdpd0dNV1JYT3ByMTJYMk9NOWpITkU4bnBhb09nQWJ5OXFyWXVvaFZJblErZFFzdHFMRjl1dmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5NzU5CWZpbGU6SVPCsl8wLjEzLjdfeDY0LXNldHVwLmV4ZQptbzZxVXJwd3o3c2NvUS9GWWhNVkppVk96cmZHT0hVd1I3M1RLanRJclJHVnNmd0IvMTEwbXUyNEduek9vTlNmem1IbDJXM0J2WkVucEZRelBKMXhDdz09Cg==",
+      "url": "https://github.com/NJ163/is2/releases/download/v0.13.7/IS2_0.13.7_x64-setup.exe"
     }
   }
 }

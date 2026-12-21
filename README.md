@@ -15,12 +15,12 @@ Windows 用の、軽い PDF ビューア兼エディタです。休日に個人�
 
 はじめての方は、下の「[はじめての方へ](#はじめての方へ)」の手順で進めてください。
 
-**[バージョン 0.13.3 のダウンロードページ](https://github.com/NJ163/is2/releases/tag/v0.13.3)**
+**[バージョン 0.13.7 のダウンロードページ](https://github.com/NJ163/is2/releases/tag/v0.13.7)**
 
 | ファイル | 内容 | 大きさ |
 |---|---|---|
-| `IS2_0.13.3_x64-setup.exe` | インストーラ | 約 39 MB |
-| `IS2-manual_0.13.3.pdf` | 使い方ガイド（50ページ） | 約 5 MB |
+| `IS2_0.13.7_x64-setup.exe` | インストーラ | 約 39 MB |
+| `IS2-manual_0.13.7.pdf` | 使い方ガイド（52ページ） | 約 5 MB |
 | `THIRD_PARTY_NOTICES.txt` | 使っているライブラリの著作権表示とライセンスの全文 | 約 1 MB |
 
 使う前に [利用条件](TERMS.md) をお読みください。
@@ -31,9 +31,9 @@ Windows 用の、軽い PDF ビューア兼エディタです。休日に個人�
 
 ### 1. ダウンロードする
 
-**[IS² をダウンロードする（約39MB）](https://github.com/NJ163/is2/releases/download/v0.13.3/IS2_0.13.3_x64-setup.exe)**
+**[IS² をダウンロードする（約39MB）](https://github.com/NJ163/is2/releases/download/v0.13.7/IS2_0.13.7_x64-setup.exe)**
 
-終わると、「ダウンロード」フォルダーに「IS2_0.13.3_x64-setup.exe」というファイルができます。
+終わると、「ダウンロード」フォルダーに「IS2_0.13.7_x64-setup.exe」というファイルができます。
 
 ブラウザ（ホームページを見るソフト）が、途中で注意を出すことがあります。そのときは次のように進めます。
 
@@ -42,7 +42,7 @@ Windows 用の、軽い PDF ビューア兼エディタです。休日に個人�
 
 ### 2. ファイルを開く
 
-ダウンロードした「IS2_0.13.3_x64-setup.exe」をダブルクリックします。青い画面で「Windows によって PC が保護されました」と出たら、次の2つを順に押します。
+ダウンロードした「IS2_0.13.7_x64-setup.exe」をダブルクリックします。青い画面で「Windows によって PC が保護されました」と出たら、次の2つを順に押します。
 
 **(1)「詳細情報」を押します。**
 
@@ -50,7 +50,7 @@ Windows 用の、軽い PDF ビューア兼エディタです。休日に個人�
 
 最初の画面。赤い枠の「詳細情報」を押します。
 
-**(2)「アプリ」が「IS2_0.13.3_x64-setup.exe」になっていることを見て、「実行」を押します。**
+**(2)「アプリ」が「IS2_0.13.7_x64-setup.exe」になっていることを見て、「実行」を押します。**
 
 ![「詳細情報」を押した後の画面。「実行」に赤い枠](images/02-windows-run.png)
 
@@ -153,13 +153,13 @@ IS² の画面。押すと大きく表示します。
 PowerShell で次を実行し、出た値が下の表と同じなら、配ったままのファイルです。
 
 ```powershell
-Get-FileHash .\IS2_0.13.3_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\IS2_0.13.7_x64-setup.exe -Algorithm SHA256
 ```
 
 | ファイル | SHA256 |
 |---|---|
-| `IS2_0.13.3_x64-setup.exe` | `B485AB98FFE1160D84153075294190D8CC7546FC4AEDE2901A9E271B9F4732F8` |
-| `IS2-manual_0.13.3.pdf` | `80CFB4034BCBD7C0F588ABEA3B2377EC01BC1AA9B6E17CF2CD21289C2BA1E2B0` |
+| `IS2_0.13.7_x64-setup.exe` | `9DF66B347918A79745EF1B9C95F2D6D9596F214AEB4ECDF0C437479D93344F8F` |
+| `IS2-manual_0.13.7.pdf` | `EDEA1277B2F6847E7093B1B7AD8DB2AB7ED160AD4664F90CECAB2A6A2C41EA79` |
 | `THIRD_PARTY_NOTICES.txt` | `4E0BF4C95BA9E5A83ABA534040EE9DD8D5D16BA7F882A0807FF646162925319A` |
 
 ## 注意
