@@ -1,6 +1,6 @@
 # IS²（アイシス）利用条件
 
-対象の版：0.13.7（試用版）  
+対象の版：0.13.9（試用版）  
 提供者（作者）：休日情ｼｽ
 
 IS² は、休日に個人で作っている Windows 用の PDF ソフトです。
@@ -65,7 +65,7 @@ IS² は、休日に個人で作っている Windows 用の PDF ソフトです�
 
 IS² は、次のソフトウェアとデータを使っています。それぞれの権利は、それぞれの作者にあります。
 
-**すべての部品の著作権表示とライセンスの全文は、`THIRD_PARTY_NOTICES.txt` にあります。** [ダウンロードページ](https://github.com/NJ163/is2/releases/tag/v0.13.7)のほか、アプリの「設定 ▾」→「著作権情報」→「全文を見る」と、インストール先のフォルダでも読めます。下は主なものの一覧です。
+**すべての部品の著作権表示とライセンスの全文は、`THIRD_PARTY_NOTICES.txt` にあります。** [ダウンロードページ](https://github.com/NJ163/is2/releases/tag/v0.13.9)のほか、アプリの「設定 ▾」→「著作権情報」→「全文を見る」と、インストール先のフォルダでも読めます。下は主なものの一覧です。
 
 ### 画面と PDF の処理（JavaScript）
 
@@ -75,8 +75,8 @@ IS² は、次のソフトウェアとデータを使っています。それぞ
 | pdf-lib 1.17.1、@cantoo/pdf-lib 2.7.4、@pdf-lib/fontkit 1.1.1 | MIT |
 | @signpdf/signpdf、@signpdf/signer-p12、@signpdf/placeholder-pdf-lib 3.3.0 | MIT |
 | buffer 6.0.3 | MIT |
-| pdfjs-dist（pdf.js）6.1.200 | Apache-2.0 |
-| node-forge 1.4.0 | BSD-3-Clause（GPL-2.0 との選択で BSD を選択） |
+| pdfjs-dist（pdf.js）6.5.438 | Apache-2.0 |
+| node-forge 1.4.5 | BSD-3-Clause（GPL-2.0 との選択で BSD を選択） |
 | @tauri-apps/api と各プラグイン | MIT または Apache-2.0 |
 
 ### 本体（Rust）

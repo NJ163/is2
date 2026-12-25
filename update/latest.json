@@ -1,11 +1,11 @@
 {
-  "version": "0.13.7",
-  "notes": "線なぞりの「使い方」の説明を、今の操作（線に沿ってクリックで点を置き、Enter かダブルクリックで引く）に合わせました。使い方ガイドの線なぞり・塗りつぶし・セット差込の説明を直し、「公図で調査素図を作る」の節を足しました。",
-  "pub_date": "2026-12-21T05:09:49Z",
+  "version": "0.13.9",
+  "notes": "0.13.7以前で墨消ししたPDFは、元のファイルから作り直してください。墨消ししたページや、抜き出しで外したページの元の文字が、保存した PDF の中に残ることがある不具合を直しました。印刷のページ範囲の「指定」が空のままだと全ページが印刷されていたのを直しました。編集のパネルが紙の左端に重ならないようにし、サムネイルが今のページに付いてくるようにしました。",
+  "pub_date": "2026-12-25T10:28:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkVSK0pKYzZsWmZUMlpyMW44KzZaTmFicVAzajhsQTdpd0dNV1JYT3ByMTJYMk9NOWpITkU4bnBhb09nQWJ5OXFyWXVvaFZJblErZFFzdHFMRjl1dmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODI5NzU5CWZpbGU6SVPCsl8wLjEzLjdfeDY0LXNldHVwLmV4ZQptbzZxVXJwd3o3c2NvUS9GWWhNVkppVk96cmZHT0hVd1I3M1RLanRJclJHVnNmd0IvMTEwbXUyNEduek9vTlNmem1IbDJXM0J2WkVucEZRelBKMXhDdz09Cg==",
-      "url": "https://github.com/NJ163/is2/releases/download/v0.13.7/IS2_0.13.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUk1uTHE0YVFwRk5DWjJ0Zi9kUmJienNPRUxES0ZXcks5NkhSR2o2SkZUN254ZG55RHlDcXprWW9lNkxDS3VSbS8yVkNmdWg4T3A0OFdVK2dnUm5od2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkzOTM4CWZpbGU6SVPCsl8wLjEzLjlfeDY0LXNldHVwLmV4ZQoveGQ2MGhwQVQwcHJzSXBSOFRGdHdWa084Y014d3ExTHVVTWs3L3ZVa21QNXVkQkJ1dmxVNDBaYzQ2T2pSajdIQU1uREdtVGFGYXRTckl3b0E3dFFDUT09Cg==",
+      "url": "https://github.com/NJ163/is2/releases/download/v0.13.9/IS2_0.13.9_x64-setup.exe"
     }
   }
 }
