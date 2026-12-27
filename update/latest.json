@@ -1,11 +1,11 @@
 {
-  "version": "0.13.9",
-  "notes": "0.13.7以前で墨消ししたPDFは、元のファイルから作り直してください。墨消ししたページや、抜き出しで外したページの元の文字が、保存した PDF の中に残ることがある不具合を直しました。印刷のページ範囲の「指定」が空のままだと全ページが印刷されていたのを直しました。編集のパネルが紙の左端に重ならないようにし、サムネイルが今のページに付いてくるようにしました。",
-  "pub_date": "2026-12-25T10:28:16Z",
+  "version": "0.13.12",
+  "notes": "終了や×で未保存の編集が消えることがある不具合と、閲覧パスワード付きの公図・ニコイチ結合・ページ整理の不具合を直しました。0.13.7以前で墨消ししたPDFは、元のファイルから作り直してください。",
+  "pub_date": "2026-12-27T09:01:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUk1uTHE0YVFwRk5DWjJ0Zi9kUmJienNPRUxES0ZXcks5NkhSR2o2SkZUN254ZG55RHlDcXprWW9lNkxDS3VSbS8yVkNmdWg4T3A0OFdVK2dnUm5od2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkzOTM4CWZpbGU6SVPCsl8wLjEzLjlfeDY0LXNldHVwLmV4ZQoveGQ2MGhwQVQwcHJzSXBSOFRGdHdWa084Y014d3ExTHVVTWs3L3ZVa21QNXVkQkJ1dmxVNDBaYzQ2T2pSajdIQU1uREdtVGFGYXRTckl3b0E3dFFDUT09Cg==",
-      "url": "https://github.com/NJ163/is2/releases/download/v0.13.9/IS2_0.13.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkJGemNnWE1IcmJpV04yR2RYaVVTN0V4VHE2RUdvNGU2dGZnVWYzQUFEMFBqenBOdjcxYmFXbmtrVG1MSGFRZzdpbm9EenpFUzRUR3lnQjlJOXhzK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxNzUxCWZpbGU6SVPCsl8wLjEzLjEyX3g2NC1zZXR1cC5leGUKdy8rOEY4R3Z4N05kVnBQK0E5bGhwSlMwZmdPSkprK09uSGxYd3ZKWXFGdUQrNkdTQUxDbXdYcktWTEFaRDFUUHFqVkVEbmJveklMb0dmSWdWamlmQmc9PQo=",
+      "url": "https://github.com/NJ163/is2/releases/download/v0.13.12/IS2_0.13.12_x64-setup.exe"
     }
   }
 }
