@@ -1,11 +1,11 @@
 {
-  "version": "0.13.14",
-  "notes": "CRM 連携の共有キーを、CRM の画面から自動で受け取れるようにしました（この仕組みのある CRM が要ります）。0.13.7以前で墨消ししたPDFは、元のファイルから作り直してください。",
-  "pub_date": "2026-12-31T05:10:10Z",
+  "version": "0.13.15",
+  "notes": "登記簿で、同じ氏名で住所の違う共有者が1人にまとめられることがあったのを直しました（その場合は「所有者は要照合」と知らせます）。0.13.7以前で墨消ししたPDFは、元のファイルから作り直してください。",
+  "pub_date": "2027-01-02T04:36:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUklrTGVOWGdOZW5YaUxvUzViN0ZJWWlCdElJNkFwRjhrYXUrUUE3NjMyRG51dGlOT1U1QUQ3UDBnU29JK3l3aUF1a0E2c05ERzFZcUVTTDVTd2UvRVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjkzNzkwCWZpbGU6SVPCsl8wLjEzLjE0X3g2NC1zZXR1cC5leGUKU0dobTVYRjN0KzJDV0xIcUcrYTY4Nmg5SlpyR3doTFMwTDNmYzRxRUV3bUJwUkl2NlZia0hGZTBzZ3ZySTh4K2syOUNDa2NiZHphdFc4S2hxVDg1Q1E9PQo=",
-      "url": "https://github.com/NJ163/is2/releases/download/v0.13.14/IS2_0.13.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVGk2b01rbzVnUkJCbmw0dnJkeWd1VDBqMVpGbEZKUWpzS3dodzFhVmxHUUt6WUlrYXh3MnhZY2RkRE1tZjhSSHpiWFNRa2g4OTEza1VQeFJlVVEyaGlrbGUzRVZKMVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY0NTYxCWZpbGU6SVPCsl8wLjEzLjE1X3g2NC1zZXR1cC5leGUKRVp6THplYUNiTHh5WGtrYXVMbm5WaXkvQTMxVFFMaWRCTmRuOXA1RDU1WElLaGZBcW4zRGJvaXRBM1BrQ1NQT3FxUlJJWlV3Wm1TcURuekJGSFd6QVE9PQo=",
+      "url": "https://github.com/NJ163/is2/releases/download/v0.13.15/IS2_0.13.15_x64-setup.exe"
     }
   }
 }
